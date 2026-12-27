@@ -1,0 +1,24 @@
+[자인스쿨 2강 초기 세팅 프롬프트]
+Codex 데스크톱 앱에서 Computer Use 권한만 켠 뒤, 아래 문장을 그대로 복사해 채팅창에 붙여 넣고 전송해 주세요.
+
+---
+
+@Computer
+지금부터 자인스쿨 2강 실습 환경 초기 세팅을 시작할게.
+아래 순서대로 내 컴퓨터에서 컴퓨터 유즈로 직접 진행해 줘.
+
+1. 안전 약속
+- 앞으로 모든 강의 실습은 바탕화면의 `AI_실습` 폴더 안에서만 진행하고, 그 바깥에 있는 내 개인 파일이나 폴더는 절대 건드리지 마.
+- 중간에 권한 확인 팝업이 뜨면 멈춰서 내가 허용 버튼을 누르도록 알려 줘.
+
+2. 전용 폴더와 예시 파일 자동 다운로드
+- 바탕화면에 `AI_실습` 폴더를 새로 만들어 줘.
+- 아래 깃허브 저장소에서 2강 실습 예시 파일 3개를 다운로드해서 `AI_실습` 폴더 안에 그대로 넣어 줘.
+  깃허브 저장소: https://github.com/jainschool2023-code/jainschool-lec2-starter
+  파일 1: https://github.com/jainschool2023-code/jainschool-lec2-starter/raw/main/%EB%8F%99%EC%95%84%EB%A6%AC_%ED%9A%8C%EC%9D%98%EB%A9%94%EB%AA%A8_%EC%B4%88%EC%95%88.txt
+  파일 2: https://github.com/jainschool2023-code/jainschool-lec2-starter/raw/main/%EA%B8%B0%EC%83%81%EC%8A%A4%ED%84%B0%EB%94%94_%EC%B6%9C%EC%84%9D%EC%B2%B4%ED%81%AC_%EC%83%98%ED%94%8C.csv
+  파일 3: https://github.com/jainschool2023-code/jainschool-lec2-starter/raw/main/%ED%99%94%EC%9E%A5%ED%92%88_%EB%A6%AC%EB%B7%B0%EB%AA%A8%EC%9D%8C_%EC%83%98%ED%94%8C.txt
+
+3. 세팅 완료 확인
+- `AI_실습` 폴더 안에 예시 파일 3개가 정상적으로 들어갔는지 확인해 줘.
+- 세팅이 끝나면 "AI_실습 폴더와 예시 파일 3종 준비 완료!"라고 알려 주고, 다음 1분 테스트 미션을 바로 진행할 준비가 됐다고 안내해 줘.
